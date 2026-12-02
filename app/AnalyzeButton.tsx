@@ -52,7 +52,7 @@ export default function AnalyzeButton({
   return (
     <div>
       <button className="analyze" onClick={run} disabled={state === "loading"}>
-        {state === "loading" ? "Analyzing with Gemini…” : "Analyze with AI"}
+        {state === "loading" ? "Analyzing with Gemini..." : "Analyze with AI"}
       </button>
       {state === "error" && <div className="analysis"><span className="err">{error}</span></div>}
       {state === "done" && result && (
